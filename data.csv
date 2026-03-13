@@ -1,0 +1,5 @@
+Date,Account,Category,Description,Amount,Type
+2026-03-04,Cash,Food,bxsd,-122.0,Expense
+2026-03-04,SBI Bank,Food,htdr,-4.0,Expense
+2026-03-04,SBI Bank,Salary,fdg,-11110.0,Expense
+2026-03-04,SBI Bank,Salary,af,111111110.0,Income
